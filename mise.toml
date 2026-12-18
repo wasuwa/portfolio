@@ -3,5 +3,5 @@ minimum_release_age = "7d"
 lockfile = true
 
 [tools]
-node = "26.8.2"
+node = "26.15.1"
 pnpm = "12.4.1"
